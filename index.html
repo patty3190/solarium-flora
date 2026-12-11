@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日光室 SOLARIUM — 以光為語言的花藝工作室</title>
+<meta name="description" content="日光室 SOLARIUM Floral Lab — 依色溫配花、全程溫控冷鏈、台北當日配送。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<span hidden data-title data-title-zh="日光室 SOLARIUM — 以光為語言的花藝工作室" data-title-en="SOLARIUM — A Floral Lab that Designs with Light"></span>
+<div data-slot="header"></div>
+
+<!-- ================= HERO ================= -->
+<section class="hero hero--full">
+  <div class="hero__bg" aria-hidden="true">
+    <img src="assets/img/1771121411957-0f2c56ec8bae.jpg" alt="">
+  </div>
+  <div class="hero__shade" aria-hidden="true"></div>
+  <div class="wrap hero__grid">
+    <div class="hero__copy reveal">
+      <span class="eyebrow" data-i18n="hero.eyebrow"></span>
+      <h1 data-i18n="hero.title"></h1>
+      <p class="hero__lead" data-i18n="hero.lead"></p>
+      <p class="hero__en" data-i18n="hero.en"></p>
+      <div class="hero__cta">
+        <a href="#shop" class="btn btn--sun"><span data-i18n="hero.cta1"></span><span class="arrow">→</span></a>
+        <a href="#lab" class="btn btn--ghost" data-i18n="hero.cta2"></a>
+      </div>
+      <div class="hero__stats">
+        <div><b>4°C</b><small data-i18n="hero.s1"></small></div>
+        <div><b>3H</b><small data-i18n="hero.s2"></small></div>
+        <div><b>7–10D</b><small data-i18n="hero.s3"></small></div>
+      </div>
+    </div>
+    <div class="hero__hud reveal">
+      <div class="readout"><span data-i18n="ro.time"></span><b data-clock>--:--:--</b></div>
+      <div class="readout"><span data-i18n="ro.golden"></span><b data-golden>—</b><div class="bar"><i data-daylight style="width:0"></i></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker__track" data-ticker></div></div>
+
+<!-- ================= COLLECTIONS ================= -->
+<section class="section" id="collections">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow" data-i18n="col.eyebrow"></span><h2 data-i18n="col.title"></h2></div>
+      <p data-i18n="col.desc"></p>
+    </div>
+    <div class="cols">
+      <a href="#shop" class="col-card reveal" data-filter-link="bouquet">
+        <img src="assets/img/1563241527-3004b7be0ffd.jpg" alt="" loading="lazy">
+        <span class="col-card__tag">C—01 · 3200K</span>
+        <div class="col-card__body"><div><small>Bouquets</small><h3 data-i18n="col.1"></h3></div><span class="col-card__go">→</span></div>
+      </a>
+      <a href="#shop" class="col-card reveal" data-filter-link="stem">
+        <img src="assets/img/1518895949257-7621c3c786d7.jpg" alt="" loading="lazy">
+        <span class="col-card__tag">C—02 · 2900K</span>
+        <div class="col-card__body"><div><small>Single Stems</small><h3 data-i18n="col.2"></h3></div><span class="col-card__go">→</span></div>
+      </a>
+      <a href="#subscribe" class="col-card reveal">
+        <img src="assets/img/1567696153798-9111f9cd3d0d.jpg" alt="" loading="lazy">
+        <span class="col-card__tag">C—03 · WEEKLY</span>
+        <div class="col-card__body"><div><small>Subscription</small><h3 data-i18n="col.3"></h3></div><span class="col-card__go">→</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SHOP ================= -->
+<section class="section section--cream" id="shop">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow" data-i18n="shop.eyebrow"></span><h2 data-i18n="shop.title"></h2></div>
+      <div class="filters" data-filters>
+        <button class="is-active" data-f="all"><span data-i18n="f.all"></span><em class="f-count" data-count-for="all"></em></button>
+        <button data-f="bouquet"><span data-i18n="f.bouquet"></span><em class="f-count" data-count-for="bouquet"></em></button>
+        <button data-f="stem"><span data-i18n="f.stem"></span><em class="f-count" data-count-for="stem"></em></button>
+        <button data-f="wrap"><span data-i18n="f.wrap"></span><em class="f-count" data-count-for="wrap"></em></button>
+      </div>
+    </div>
+    <div class="products" data-products></div>
+    <div class="more-bar">
+      <span class="more-bar__info mono" data-showing></span>
+      <button class="btn btn--dark" data-more-btn></button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LAB ================= -->
+<section class="section section--dark" id="lab">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow" data-i18n="lab.eyebrow"></span><h2 data-i18n="lab.title"></h2></div>
+      <p data-i18n="lab.desc"></p>
+    </div>
+    <div class="process">
+      <div class="step"><span class="step__no">01 / 04</span><h3 data-i18n="lab.1"></h3><h4 data-i18n="lab.1en"></h4><p data-i18n="lab.1p"></p><div class="step__data">05:00<small>HARVEST</small></div></div>
+      <div class="step"><span class="step__no">02 / 04</span><h3 data-i18n="lab.2"></h3><h4 data-i18n="lab.2en"></h4><p data-i18n="lab.2p"></p><div class="step__data">4°C<small>· 6 HRS</small></div></div>
+      <div class="step"><span class="step__no">03 / 04</span><h3 data-i18n="lab.3"></h3><h4 data-i18n="lab.3en"></h4><p data-i18n="lab.3p"></p><div class="step__data">2600–5000K<small>PALETTE</small></div></div>
+      <div class="step"><span class="step__no">04 / 04</span><h3 data-i18n="lab.4"></h3><h4 data-i18n="lab.4en"></h4><p data-i18n="lab.4p"></p><div class="step__data">≈ 3H<small>DOOR TO DOOR</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SUBSCRIPTION ================= -->
+<section class="sub" id="subscribe">
+  <div class="wrap sub__inner">
+    <div class="reveal">
+      <span class="eyebrow" style="color:var(--sun-soft)" data-i18n="sub.eyebrow"></span>
+      <h2 data-i18n="sub.title"></h2>
+      <p data-i18n="sub.desc"></p>
+      <a href="#subscribe" class="btn btn--ghost" style="margin-top:32px"><span data-i18n="sub.cta"></span><span class="arrow">→</span></a>
+    </div>
+    <div class="plans reveal" data-plans>
+      <div class="plan"><span class="plan__freq">WEEKLY</span><div class="plan__name"><span data-i18n="plan.1"></span><small data-i18n="plan.1d"></small></div><span class="plan__price">NT$880 <small data-i18n="per"></small></span></div>
+      <div class="plan is-active"><span class="plan__freq">BI-WEEK</span><div class="plan__name"><span data-i18n="plan.2"></span><small data-i18n="plan.2d"></small></div><span class="plan__price">NT$1,580 <small data-i18n="per"></small></span></div>
+      <div class="plan"><span class="plan__freq">MONTHLY</span><div class="plan__name"><span data-i18n="plan.3"></span><small data-i18n="plan.3d"></small></div><span class="plan__price">NT$4,200 <small data-i18n="per"></small></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STORY ================= -->
+<section class="section" id="story">
+  <div class="wrap story">
+    <div class="story__img reveal">
+      <span class="corner tl"></span><span class="corner br"></span>
+      <img src="assets/img/1487070183336-b863922373d4.jpg" alt="日光室工作室 Solarium studio" loading="lazy">
+      <div class="readout">Studio · Daan, Taipei<b>16:00 · 2800K</b></div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow" data-i18n="story.eyebrow"></span>
+      <h2 data-i18n="story.title"></h2>
+      <p data-i18n="story.p1"></p>
+      <p data-i18n="story.p2"></p>
+      <div class="story__sign">
+        <div><b>12</b><small data-i18n="story.s1"></small></div>
+        <div><b>1,400+</b><small data-i18n="story.s2"></small></div>
+        <div><b>68%</b><small data-i18n="story.s3"></small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div data-slot="footer"></div>
+
+<script src="assets/app.js"></script>
+<script>
+(() => {
+  const { PRODUCTS, cardHTML, bindAdd, observeReveal, t } = SL;
+  let filter = "all";
+  const PAGE = 12;
+  let expanded = false;
+
+  function renderProducts() {
+    const grid = document.querySelector("[data-products]");
+    const list = PRODUCTS.filter((p) => filter === "all" || p.cat === filter);
+    const shown = expanded ? list : list.slice(0, PAGE);
+    grid.innerHTML = shown.map(cardHTML).join("");
+    bindAdd(grid); observeReveal();
+    document.querySelectorAll("[data-f]").forEach((b) => b.classList.toggle("is-active", b.dataset.f === filter));
+    document.querySelectorAll("[data-count-for]").forEach((e) => {
+      const f = e.dataset.countFor;
+      e.textContent = PRODUCTS.filter((p) => f === "all" || p.cat === f).length;
+    });
+    const btn = document.querySelector("[data-more-btn]");
+    const bar = btn.parentElement;
+    bar.style.display = list.length > PAGE ? "" : "none";
+    btn.innerHTML = expanded ? `${t("less")} <span class="arrow">↑</span>` : `${t("more")} <span class="arrow">↓</span>`;
+    document.querySelector("[data-showing]").textContent = t("showing").replace("{a}", shown.length).replace("{b}", list.length);
+  }
+  function setFilter(f) { filter = f; expanded = false; renderProducts(); }
+  document.querySelector("[data-more-btn]").addEventListener("click", () => {
+    expanded = !expanded; renderProducts();
+    if (!expanded) document.querySelector("#shop").scrollIntoView({ behavior: "smooth" });
+  });
+  document.querySelectorAll("[data-f]").forEach((b) => b.addEventListener("click", () => setFilter(b.dataset.f)));
+  document.querySelectorAll("[data-filter-link]").forEach((a) => a.addEventListener("click", () => setFilter(a.dataset.filterLink)));
+  document.querySelectorAll(".plan").forEach((p) => p.addEventListener("click", () => {
+    document.querySelectorAll(".plan").forEach((x) => x.classList.remove("is-active")); p.classList.add("is-active");
+  }));
+
+  function renderTicker() {
+    const items = t("ticker");
+    const html = items.map((s) => `<span>${s}</span>`).join("");
+    document.querySelector("[data-ticker]").innerHTML = html + html;
+  }
+
+  /* Live readouts: Taipei time + golden hour countdown */
+  function tick() {
+    const now = new Date();
+    const tp = new Date(now.toLocaleString("en-US", { timeZone: "Asia/Taipei" }));
+    const pad = (n) => String(n).padStart(2, "0");
+    document.querySelector("[data-clock]").textContent = `${pad(tp.getHours())}:${pad(tp.getMinutes())}:${pad(tp.getSeconds())} GMT+8`;
+    const mins = tp.getHours() * 60 + tp.getMinutes();
+    const gStart = 16 * 60 + 25, gEnd = 17 * 60 + 10, rise = 6 * 60 + 30;
+    let label;
+    if (mins >= gStart && mins < gEnd) label = t("ro.now");
+    else if (mins < gStart) { const d = gStart - mins; label = `${t("ro.in")} ${Math.floor(d / 60)}H ${pad(d % 60)}M`; }
+    else label = t("ro.tomorrow") + " · 16:25";
+    document.querySelector("[data-golden]").textContent = label;
+    const pct = Math.max(0, Math.min(100, ((mins - rise) / (gEnd - rise)) * 100));
+    document.querySelector("[data-daylight]").style.width = pct + "%";
+  }
+
+  SL.onRender(() => { renderProducts(); renderTicker(); tick(); });
+  SL.start();
+  setInterval(tick, 1000);
+})();
+</script>
+</body>
+</html>
